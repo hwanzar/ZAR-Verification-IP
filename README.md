@@ -11,13 +11,23 @@ ZAR-Verification-IP/
 │   └── amba_apb_if.sv          # AMBA APB4 SystemVerilog interface
 ├── src/
 │   ├── common/                 # Shared DV base classes, macros, and utilities (dv_common_pkg)
-│   └── amba/
-│       ├── axi/                # AMBA AXI4 VIP (master/slave, memory, scoreboard, coverage, checker)
-│       ├── apb/                # AMBA APB4 VIP (PSTRB, PPROT, wait states, PSLVERR, coverage, checker)
-│       └── ahb/                # Placeholder for future AMBA AHB VIP
+│   ├── amba/
+│   │   ├── axi/                # AXI4 VIP        (done)
+│   │   ├── apb/                # APB4 VIP        (done)
+│   │   ├── ahb/                # AHB-Lite/AHB5   (planned, see PLAN.md)
+│   │   ├── axil/               # AXI4-Lite       (planned)
+│   │   └── axis/               # AXI4-Stream     (planned)
+│   ├── bus/wishbone/           # Wishbone B4     (planned)
+│   ├── peripheral/
+│   │   ├── uart/               # UART            (planned)
+│   │   ├── spi/                # SPI / QSPI      (planned)
+│   │   └── i2c/                # I2C             (planned)
+│   ├── automotive/can/         # CAN 2.0 / CAN-FD (planned)
+│   └── video/dvp/              # DVP camera port (planned)
 ├── tests/
 │   ├── *.sv, sim_main.cpp      # AXI4 UVM testbench and 19 gated tests
-│   └── apb/                    # APB4 UVM testbench and 6 gated tests
+│   ├── apb/                    # APB4 UVM testbench and 6 gated tests
+│   └── <proto>/                # One folder per planned VIP
 ├── docs/                       # Architecture specs, profiles, and verification reports
 ├── Makefile                    # Unified build / run / regression targets for AXI4 and APB4
 └── setup.sh                    # Toolchain discovery helper
@@ -42,8 +52,8 @@ ZAR-Verification-IP/
 - Passive monitor, golden reference memory scoreboard, software functional coverage (22 required bins), and protocol checker (`AMBA_APB_CHK_*`)
 - See `docs/APB4_VIP.md`
 
-### 3. AMBA AHB VIP (`src/amba/ahb/`)
-- Planned (directory placeholder ready).
+### 3. Planned VIPs
+AHB-Lite/AHB5, AXI4-Lite, AXI4-Stream, Wishbone B4, UART, SPI/QSPI, I2C, CAN/CAN-FD, and DVP each have a folder skeleton and a detailed `PLAN.md`. See [`docs/ROADMAP.md`](docs/ROADMAP.md) for order, shared conventions, and the definition of done.
 
 ## Quick Start
 
