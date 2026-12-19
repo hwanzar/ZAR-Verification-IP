@@ -1,0 +1,21 @@
+# test-name followed by the log markers that must appear for the run to count as passing.
+# Every test in REGRESS_TESTS needs a line here; '-' means no marker beyond the gates in the Makefile.
+axivip_uvm_smoke_test -
+amba_axi_m2_m3_test M2_M3
+amba_axi_m4_loopback_test M4_LOOPBACK M4_INJECT
+amba_axi_m5_env_active_test M5_ACTIVE M5_CB
+amba_axi_m5_env_passive_test M5_PASSIVE
+amba_axi_m5_reconfig_test M5_RECONFIG M5_DRVCB M5_LIMITS M5_SLVCFG
+amba_axi_pre6_outstanding_test PRE6_OUTSTANDING PRE6_ORDER PRE6_REORDER PRE6_INTERLEAVE PRE6_LIMIT PRE6_RESET
+amba_axi_pre6_wfirst_test PRE6_WFIRST PRE6_RW_OVERLAP
+amba_axi_pre6_ready_on_valid_test PRE6_RV
+amba_axi_pre6_user_test PRE6_USER
+amba_axi_pre6_user_seq_test PRE6_USER
+amba_axi_pre6_bus_test PRE6_LANES PRE6_EXCL PRE6_WSTRB PRE6_HS_STALL PRE6_OUTLIM PRE6_RESETRULE PRE6_FIFO
+amba_axi_pre6_env_test PRE6_ENV
+amba_axi_m6_sb_mem_test M6_SB_MEM
+amba_axi_m6_sb_collision_test M6_SB_COLLISION
+amba_axi_m6_sb_mismatch_test M6_SB_MISMATCH
+amba_axi_m6_cov_matrix_test M6_COV_MATRIX AXI_COV_REPORT
+amba_axi_m6_err_resp_test M6_ERR_RESP
+amba_axi_m6_err_inject_test M6_ERR_INJECT

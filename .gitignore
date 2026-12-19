@@ -1,0 +1,8 @@
+/build/
+/obj_dir/
+/logs/
+/.deps/
+/core
+*.fst
+*.vcd
+*:Zone.Identifier

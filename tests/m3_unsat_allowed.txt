@@ -1,0 +1,6 @@
+amba_axi_transaction\.sv:[0-9]+: Unsatisfied constraint: 'if \(burst_type == AMBA_AXI_BURST_(FIXED|INCR|WRAP)\)'
+amba_axi_transaction\.sv:[0-9]+: Unsatisfied constraint: 'int'\(burst_size\) <= clog2\(
+test_lib\.sv:[0-9]+: Unsatisfied constraint: 'burst_type == AMBA_AXI_BURST_(FIXED|INCR|WRAP);'
+test_lib\.sv:[0-9]+: Unsatisfied constraint: 'burst_len == 8'd(16|2);'
+test_lib\.sv:[0-9]+: Unsatisfied constraint: 'addr == 64'hff8;'
+test_lib\.sv:[0-9]+: Unsatisfied constraint: 'burst_size == 3'd2;'

@@ -1,0 +1,7 @@
+# test-name followed by required log markers.
+amba_apb_smoke_test APB_SMOKE APB_SB_REPORT APB_COV_REPORT
+amba_apb_pstrb_test APB_PSTRB APB_SB_REPORT APB_COV_REPORT
+amba_apb_wait_state_test APB_WAIT APB_SB_REPORT APB_COV_REPORT
+amba_apb_slverr_test APB_SLVERR APB_SB_REPORT APB_COV_REPORT
+amba_apb_cov_test APB_COV APB_SB_REPORT APB_COV_REPORT
+amba_apb_neg_chk_test APB_NEG_CHK TB_APB_NEG_ENABLE_NO_SEL TB_APB_NEG_SETUP_TO_ACCESS TB_APB_NEG_HOLD_STABLE TB_APB_NEG_READ_PSTRB
